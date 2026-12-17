@@ -39,6 +39,23 @@ import phishguardSs6 from '../../assets/images/projects/phishguard/phishguard-ss
 import phishguardSs7 from '../../assets/images/projects/phishguard/phishguard-ss-7.webp';
 import phishguardSs8 from '../../assets/images/projects/phishguard/phishguard-ss-8.webp';
 import phishguardSs9 from '../../assets/images/projects/phishguard/phishguard-ss-9.webp';
+import rykonikPoster from '../../assets/images/projects/rykonik/rykonik-poster.webp';
+import rykonikSs1 from '../../assets/images/projects/rykonik/rykonik-ss-1.webp';
+import rykonikSs2 from '../../assets/images/projects/rykonik/rykonik-ss-2.webp';
+import rykonikSs3 from '../../assets/images/projects/rykonik/rykonik-ss-3.webp';
+import rykonikSs4 from '../../assets/images/projects/rykonik/rykonik-ss-4.webp';
+import rykonikSs5 from '../../assets/images/projects/rykonik/rykonik-ss-5.webp';
+import rykonikSs6 from '../../assets/images/projects/rykonik/rykonik-ss-6.webp';
+import vedadrishtiPoster from '../../assets/images/projects/vedadrishti/vedadrishti-poster.webp';
+import vedadrishtiBanner from '../../assets/images/projects/vedadrishti/vedadrishti-banner.webp';
+import vedadrishtiSs1 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-1.webp';
+import vedadrishtiSs2 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-2.webp';
+import vedadrishtiSs3 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-3.webp';
+import vedadrishtiSs4 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-4.webp';
+import vedadrishtiSs5 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-5.webp';
+import vedadrishtiSs6 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-6.webp';
+import vedadrishtiSs7 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-7.webp';
+import vedadrishtiSs8 from '../../assets/images/projects/vedadrishti/vedadrishti-ss-8.webp';
 
 // =====================================================================
 //  PROJECTS — SINGLE SOURCE OF TRUTH
@@ -89,6 +106,61 @@ const placeholderLearned =
   'Placeholder note on what you learned building this project — new tools, concepts or challenges you overcame.';
 
 export const projects = [
+  {
+    title: 'RYKONIK',
+    subtitle: 'FEEL · LISTEN · BELONG',
+    category: 'fullstack',
+    accent: ['#0d0524', '#a855f7'],
+    description: 'Full stack music platform with streaming, playlists, lyrics and creator uploads.',
+    tagline: 'A Music Platform for Real People',
+    longDescription:
+      'RYKONIK is a music platform with a React web app and a Django REST API. It covers listening, discovery, playlists and lyrics, plus a Creator Studio where creators upload their own songs.',
+    tags: ['React', 'Vite', 'Zustand', 'Python', 'Django', 'DRF', 'PostgreSQL', 'Redis', 'Celery'],
+    status: 'In Progress',
+    type: 'Personal Project',
+    images: { poster: rykonikPoster, screenshots: [rykonikSs6, rykonikSs1, rykonikSs2, rykonikSs3, rykonikSs4, rykonikSs5] },
+    screenshotCount: 6,
+    features: [
+      { title: 'Music Player', desc: 'Queue, shuffle, repeat and full-screen player', Icon: BsPlayBtnFill },
+      { title: 'Search & Discovery', desc: 'Find tracks, artists, albums and playlists', Icon: BsSearch },
+      { title: 'Playlists & Library', desc: 'Liked songs, saved albums and listening history', Icon: BsFileEarmarkText },
+      { title: 'Creator Studio', desc: 'Upload songs and manage albums', Icon: BsDiagram3Fill },
+      { title: 'Account Security', desc: 'Sessions and two-factor authentication', Icon: BsShieldCheck },
+      { title: 'Live Radio', desc: 'Live stations by country, mood and search', Icon: BsBroadcast },
+    ],
+    links: {},
+    whatILearned:
+      'Designing a large domain-based Django REST backend and connecting it to a React app with background processing.',
+  },
+  {
+    title: 'VEDADRISHTI AI',
+    subtitle: 'RESEARCH · ANALYZE · RECOMMEND',
+    category: 'fullstack',
+    accent: ['#1c0503', '#d9822b'],
+    description: 'YouTube intelligence platform for research, SEO audits and evidence-based recommendations.',
+    tagline: 'See the Signal Behind Your Performance',
+    longDescription:
+      'VEDADRISHTI AI brings YouTube research, channel monitoring, SEO analysis and evidence-based recommendations into one workspace. It stays read-only toward YouTube, so every change is made by a human.',
+    tags: ['Python', 'Django', 'React', 'Vite', 'Celery', 'Redis', 'PostgreSQL', 'Docker', 'Gemini', 'Groq'],
+    status: 'Completed',
+    type: 'Personal Project',
+    images: {
+      poster: vedadrishtiPoster,
+      screenshots: [vedadrishtiBanner, vedadrishtiSs1, vedadrishtiSs2, vedadrishtiSs3, vedadrishtiSs4, vedadrishtiSs5, vedadrishtiSs6, vedadrishtiSs7, vedadrishtiSs8],
+    },
+    screenshotCount: 9,
+    features: [
+      { title: 'YouTube Channel Connect', desc: 'Read-only connection and data collection', Icon: BsPlayBtnFill },
+      { title: 'SEO & Metadata Audit', desc: 'Deterministic checks on titles, descriptions and tags', Icon: BsSearch },
+      { title: 'Evidence-Based Diagnosis', desc: 'AI agent runs grounded in the supplied metadata', Icon: BsDiagram3Fill },
+      { title: 'Research & Competitors', desc: 'Keyword, public and competitor research jobs', Icon: BsPeopleFill },
+      { title: 'Monitoring & Alerts', desc: 'Public-count snapshots and change monitoring', Icon: BsBroadcast },
+      { title: 'Recommendations & Reports', desc: 'Human-reviewed suggestions and saved reports', Icon: BsFileEarmarkText },
+    ],
+    links: {},
+    whatILearned:
+      'Django APIs, background jobs with Celery and Redis, YouTube API integration and evidence-grounded AI agents.',
+  },
   {
     title: 'PhishGuard',
     subtitle: 'LEARN · SPOT · TEST · CERTIFY',

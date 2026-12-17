@@ -777,3 +777,14 @@
     display: none;
   }
 }
+/* ---------- Desktop: dono columns ke 4-4 tiles same size ke ---------- */
+@media (min-width: 981px) {
+  .certexp__col { display: flex; flex-direction: column; }
+  .certexp__col-header { min-height: 56px; }
+  .certexp__cert-list,
+  .certexp__exp-list { flex: 1; display: grid; grid-auto-rows: 1fr; gap: 18px; }
+  .certexp__cert-card { padding: 18px 20px; }
+  .certexp__cert-badge { width: 56px; height: 56px; }
+  .certexp__exp-card { margin-bottom: 0; }
+  .certexp__exp-line { margin-bottom: -18px; }
+}

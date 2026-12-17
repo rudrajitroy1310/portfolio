@@ -127,7 +127,7 @@ function CertificationsExperience() {
             </div>
 
             <div className="certexp__cert-list">
-              {certifications.slice(0, 3).map((cert, idx) => (
+              {certifications.slice(0, 4).map((cert, idx) => (
                 <div
                   key={cert.title}
                   role="button"
@@ -205,8 +205,8 @@ function CertificationsExperience() {
                   <BsBriefcaseFill />
                 </span>
                 <div>
-                  <h3>EXPERIENCE</h3>
-                  <p>My professional journey, roles and contributions in the real world.</p>
+                  <h3>MY PROFESSIONAL JOURNEY</h3>
+                  <p>Education, internship and independent development.</p>
                 </div>
               </div>
               <button type="button" className="certexp__view-all" onClick={() => setExpModalOpen(true)}>
@@ -215,7 +215,7 @@ function CertificationsExperience() {
             </div>
 
             <div className="certexp__exp-list">
-              {experience.slice(0, 3).map((exp, idx) => (
+              {experience.slice(0, 4).map((exp, idx) => (
                 <div
                   className="certexp__exp-row certexp__reveal"
                   style={{ '--i': idx }}
@@ -227,7 +227,7 @@ function CertificationsExperience() {
                   </div>
 
                   <div className="certexp__exp-card">
-                    <p className="certexp__exp-date">{exp.dateRange}</p>
+                    {exp.dateRange && <p className="certexp__exp-date">{exp.dateRange}</p>}
                     <div className="certexp__exp-top">
                       <h4>{exp.role}</h4>
                       <span className="certexp__exp-status">{exp.status}</span>

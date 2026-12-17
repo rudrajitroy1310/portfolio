@@ -120,10 +120,10 @@ function ExperienceModal({ isOpen, onClose, experience, quote }) {
             {/* ---------- Sidebar: timeline list ---------- */}
             <aside className="expmodal__sidebar">
               <p className="expmodal__eyebrow">
-                <span className="expmodal__eyebrow-line" /> EXPERIENCE
+                <span className="expmodal__eyebrow-line" /> EDUCATION &amp; EXPERIENCE
               </p>
               <h2 className="expmodal__heading">
-                My<br /><span>Journey</span>
+                Professional<br /><span>Journey</span>
               </h2>
               <p className="expmodal__desc">
                 A timeline of roles, learnings and real world experiences.
@@ -176,9 +176,11 @@ function ExperienceModal({ isOpen, onClose, experience, quote }) {
                   <div className="expmodal__detail-head">
                     <div className="expmodal__detail-head-top">
                       <span className="expmodal__status-pill">{active.status}</span>
-                      <span className="expmodal__detail-date">
-                        <BsCalendar3 /> {active.dateRange}
-                      </span>
+                      {active.dateRange && (
+                        <span className="expmodal__detail-date">
+                          <BsCalendar3 /> {active.dateRange}
+                        </span>
+                      )}
                     </div>
                     <h3>{active.role}</h3>
                     <p className="expmodal__detail-org">{active.org}</p>

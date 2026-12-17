@@ -10,7 +10,8 @@ import './ExperienceModalMobile.css';
 // status → badge color modifier (kept independent of the label text itself,
 // so any future status value just falls back to the neutral/default look)
 const STATUS_BADGE = {
-  Present: 'expmm__badge--current',
+  'Currently Pursuing': 'expmm__badge--current',
+  Ongoing: 'expmm__badge--current',
   Internship: 'expmm__badge--internship',
   Freelance: 'expmm__badge--freelance',
 };
@@ -101,7 +102,7 @@ function ExperienceModalMobile({ isOpen, onClose, experience, quote }) {
   );
 
   const stats = useMemo(() => [
-    { label: 'Experiences', value: `${experience.length}+`, icon: <BsBriefcaseFill /> },
+    { label: 'Entries', value: `${experience.length}`, icon: <BsBriefcaseFill /> },
     { label: 'Domains', value: `${new Set(experience.map((e) => e.status)).size}`, icon: <BsBarChartFill /> },
     { label: 'Growth', value: '100%', icon: <BsPatchCheckFill /> },
     { label: 'Always Learning', value: '∞', icon: <BsInfinity /> },
@@ -144,10 +145,10 @@ function ExperienceModalMobile({ isOpen, onClose, experience, quote }) {
                 {/* ---------- Header: eyebrow + heading + description ---------- */}
                 <header className="expmm__sidebar">
                   <p className="expmm__eyebrow">
-                    <span className="expmm__eyebrow-line" /> EXPERIENCE
+                    <span className="expmm__eyebrow-line" /> EDUCATION &amp; EXPERIENCE
                   </p>
                   <h2 className="expmm__heading">
-                    My<br /><span>Journey</span>
+                    Professional<br /><span>Journey</span>
                   </h2>
                   <p className="expmm__desc">
                     A timeline of roles, learnings and real world experiences.
@@ -194,7 +195,7 @@ function ExperienceModalMobile({ isOpen, onClose, experience, quote }) {
                     ) : (
                       <div className="expmm__list">
                         {filtered.map((exp, idx) => {
-                          const isCurrent = /present/i.test(exp.dateRange);
+                          const isCurrent = ['Currently Pursuing', 'Ongoing'].includes(exp.status);
                           const badgeClass = STATUS_BADGE[exp.status] || 'expmm__badge--default';
                           return (
                             <div className="expmm__row" key={`${exp.role}-${exp.dateRange}`}>

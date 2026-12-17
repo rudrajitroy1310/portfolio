@@ -38,7 +38,7 @@ function CertificationsExperienceMobile() {
   // Preview: saare cert cards (swipeable carousel, 3 ek baar me visible) aur 3 experience rows —
   // poori detail ke liye "View All" modal hai
   const previewCerts = useMemo(() => certifications, []);
-  const previewExp = useMemo(() => experience.slice(0, 3), []);
+  const previewExp = useMemo(() => experience.slice(0, 4), []);
 
   // ---------- Carousel: horizontal scroll-snap track, dots + arrow buttons uske saath sync ----------
   const dotCount = Math.max(previewCerts.length - VISIBLE_CARDS + 1, 1);
@@ -216,8 +216,8 @@ function CertificationsExperienceMobile() {
             <div className="certexp-m__block-header certexp-m__reveal">
               <span className="certexp-m__block-icon"><BsBriefcaseFill /></span>
               <div className="certexp-m__block-title">
-                <h3>EXPERIENCE</h3>
-                <p>My professional journey and contributions in the real world.</p>
+                <h3>MY PROFESSIONAL JOURNEY</h3>
+                <p>Education, internship and independent development.</p>
               </div>
               <button type="button" className="certexp-m__view-all" onClick={() => setExpModalOpen(true)}>
                 View All <BsArrowRight />
@@ -232,7 +232,7 @@ function CertificationsExperienceMobile() {
                   <div className={`certexp-m__exp-row${isLast ? ' certexp-m__exp-row--last' : ''}`} key={`${exp.role}-${idx}`}>
                     <div className="certexp-m__exp-date">
                       <span>{dateStart}</span>
-                      <span>{`- ${dateEnd}`}</span>
+                      {dateEnd && <span>{`- ${dateEnd}`}</span>}
                     </div>
                     <div className="certexp-m__exp-rail">
                       <span className="certexp-m__exp-dot certexp-m__reveal certexp-m__reveal--pop" style={{ '--i': idx }} />

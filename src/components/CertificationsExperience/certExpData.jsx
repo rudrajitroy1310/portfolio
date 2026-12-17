@@ -1,7 +1,4 @@
 import { BsAward, BsPatchCheckFill, BsBarChartFill } from 'react-icons/bs';
-import pythonIcon from '../../assets/icons/python.webp';
-import kaliIcon from '../../assets/icons/kali-linux.webp';
-import jsIcon from '../../assets/icons/javascript.webp';
 import dcscCertImage from '../../assets/images/certificates/dcsc-certificate.webp';
 import tdoLogo from '../../assets/images/certificates/tdo-logo.webp';
 import ciscoCertImage from '../../assets/images/certificates/cisco-cybersecurity-certificate.webp';
@@ -163,88 +160,40 @@ export const certQuote = {
 // touch nahi karta. ----
 export const experience = [
   {
-    role: 'Role Title Placeholder',
-    org: 'Organization / Context Placeholder',
-    status: 'Present',
-    dateRange: 'Month 2024 – Present',
-    description: 'Placeholder summary of what this role involves and what it is focused on.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
-    bullets: [
-      'Placeholder responsibility or achievement line one.',
-      'Placeholder responsibility or achievement line two.',
-      'Placeholder responsibility or achievement line three.',
-    ],
-    tools: [
-      { name: 'Kali Linux', icon: kaliIcon },
-      { name: 'Python', icon: pythonIcon },
-      { name: 'JavaScript', icon: jsIcon },
-    ],
+    role: 'Bachelor of Technology (B.Tech)',
+    org: 'Asansol Engineering College',
+    status: 'Currently Pursuing',
+    dateRange: '2023 – 2027',
+    description: 'Computer Science & Engineering (Internet of Things & Cyber Security Including Blockchain Technology). Affiliated with MAKAUT.',
+    tags: ['CSE', 'IoT', 'Cyber Security', 'Blockchain'],
+    bullets: ['Computer Science & Engineering (IoT & Cyber Security Including Blockchain Technology)', 'Affiliated with MAKAUT'],
   },
   {
-    role: 'Role Title Placeholder',
-    org: 'Organization / Context Placeholder',
+    role: 'Cybersecurity Intern',
+    org: 'CodeAlpha',
     status: 'Internship',
-    dateRange: 'Month 2023 – Month 2023',
-    description: 'Placeholder summary of what this role involves and what it is focused on.',
-    tags: ['Tag One', 'Tag Two'],
-    bullets: [
-      'Placeholder responsibility or achievement line one.',
-      'Placeholder responsibility or achievement line two.',
-      'Placeholder responsibility or achievement line three.',
-    ],
-    tools: [
-      { name: 'Python', icon: pythonIcon },
-      { name: 'JavaScript', icon: jsIcon },
-    ],
+    dateRange: '',
+    description: 'Hands-on experience in network security, threat detection, packet analysis and cybersecurity tool development.',
+    tags: ['Network Security', 'Threat Detection', 'Packet Analysis'],
+    bullets: ['Network security and threat detection', 'Packet analysis and cybersecurity tool development'],
   },
   {
-    role: 'Role Title Placeholder',
-    org: 'Organization / Context Placeholder',
-    status: 'Freelance',
-    dateRange: 'Month 2023 – Month 2023',
-    description: 'Placeholder summary of what this role involves and what it is focused on.',
-    tags: ['Tag One', 'Tag Two'],
-    bullets: [
-      'Placeholder responsibility or achievement line one.',
-      'Placeholder responsibility or achievement line two.',
-      'Placeholder responsibility or achievement line three.',
-    ],
-    tools: [
-      { name: 'JavaScript', icon: jsIcon },
-    ],
+    role: 'Independent Software Developer',
+    org: 'Independent Projects',
+    status: 'Independent',
+    dateRange: '',
+    description: 'Designing and developing full-stack applications, AI-powered systems, cybersecurity tools and digital forensic solutions.',
+    tags: ['Full Stack', 'AI', 'Cybersecurity', 'Digital Forensics'],
+    bullets: ['Full-stack applications and AI-powered systems', 'Cybersecurity tools and digital forensic solutions'],
   },
   {
-    role: 'Role Title Placeholder',
-    org: 'Organization / Context Placeholder',
-    status: 'Internship',
-    dateRange: 'Month 2022 – Month 2022',
-    description: 'Placeholder summary of what this role involves and what it is focused on.',
-    tags: ['Tag One', 'Tag Two'],
-    bullets: [
-      'Placeholder responsibility or achievement line one.',
-      'Placeholder responsibility or achievement line two.',
-      'Placeholder responsibility or achievement line three.',
-    ],
-    tools: [
-      { name: 'Python', icon: pythonIcon },
-    ],
-  },
-  {
-    role: 'Role Title Placeholder',
-    org: 'Organization / Context Placeholder',
-    status: 'Freelance',
-    dateRange: 'Month 2022 – Month 2022',
-    description: 'Placeholder summary of what this role involves and what it is focused on.',
-    tags: ['Tag One', 'Tag Two'],
-    bullets: [
-      'Placeholder responsibility or achievement line one.',
-      'Placeholder responsibility or achievement line two.',
-      'Placeholder responsibility or achievement line three.',
-    ],
-    tools: [
-      { name: 'Kali Linux', icon: kaliIcon },
-      { name: 'JavaScript', icon: jsIcon },
-    ],
+    role: 'Cybersecurity Project Developer',
+    org: 'Final Year Academic Project',
+    status: 'Ongoing',
+    dateRange: '',
+    description: 'Developing ARTB, an autonomous penetration testing orchestration system focused on intelligent security assessment and automation.',
+    tags: ['ARTB', 'Penetration Testing', 'Automation'],
+    bullets: ['Developing ARTB, an autonomous penetration testing orchestration system', 'Focused on intelligent security assessment and automation'],
   },
 ];
 
